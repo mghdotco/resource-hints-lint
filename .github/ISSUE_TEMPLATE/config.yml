@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security Vulnerabilities
+    url: https://github.com/mghdotco/resource-hints-lint/security/advisories/new
+    about: Please report security issues privately via GitHub Security Advisories.
+  - name: MGH.CO Homepage
+    url: https://mghdotco.ir
+    about: Open-source web performance and technical SEO tools by MGH.CO.

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Suboptimal Resource Hints</title>
+  <link rel="preconnect" href="https://example.com">
+  <link rel="preconnect" href="https://cdn-1.example.net">
+  <link rel="preconnect" href="https://cdn-2.example.net">
+  <link rel="preconnect" href="https://cdn-3.example.net">
+  <link rel="preconnect" href="https://cdn-4.example.net">
+  <link rel="preconnect" href="https://cdn-1.example.net">
+  <link rel="dns-prefetch" href="https://cdn-1.example.net">
+  <link rel="subresource" href="/legacy.css">
+  <link rel="preload" href="/hero.jpg">
+  <link rel="preload" href="/hero.jpg" as="image" fetchpriority="low">
+  <link rel="preload" href="/fonts/brand.ttf" as="font">
+  <link rel="preload" href="/bad.bin" as="invalid-dest">
+  <link rel="modulepreload">
+  <script src="/blocking.js"></script>
+  <style>
+    @font-face {
+      font-family: "Brand";
+      src: url("/fonts/brand.ttf") format("truetype");
+    }
+  </style>
+</head>
+<body>
+  <img src="/hero.jpg" loading="lazy" fetchpriority="high" alt="Hero">
+</body>
+</html>

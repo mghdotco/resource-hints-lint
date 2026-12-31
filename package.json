@@ -1,0 +1,56 @@
+{
+  "name": "resource-hints-lint",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI and library to lint HTML resource hints (preload, preconnect, modulepreload, dns-prefetch, fetchpriority) and Core Web Vitals (LCP/CLS) loading traps.",
+  "type": "module",
+  "main": "./src/index.js",
+  "types": "./index.d.ts",
+  "bin": {
+    "resource-hints-lint": "./bin/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.js"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "lint": "node --check bin/cli.js src/index.js src/parser.js src/rules.js src/format.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "core-web-vitals",
+    "lcp",
+    "cls",
+    "preload",
+    "preconnect",
+    "resource-hints",
+    "fetchpriority",
+    "web-performance",
+    "html",
+    "linter"
+  ],
+  "author": {
+    "name": "MGH.CO",
+    "url": "https://mghdotco.ir"
+  },
+  "homepage": "https://mghdotco.ir",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mghdotco/resource-hints-lint.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mghdotco/resource-hints-lint/issues"
+  },
+  "license": "MIT"
+}

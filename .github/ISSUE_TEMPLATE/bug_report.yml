@@ -1,0 +1,16 @@
+name: Bug Report
+description: Report a parsing issue, false positive/negative, or CLI bug
+labels: ["bug"]
+body:
+  - type: textarea
+    id: html
+    attributes:
+      label: Minimal HTML Snippet
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Expected vs Actual Behavior
+    validations:
+      required: true
